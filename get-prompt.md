@@ -7,6 +7,8 @@ sudo chmod 755 /usr/local/etc/bash_completion.d/git-prompt.sh
 ```
 
 
+`vim ~/.bashrc`
+
 ```
 # git ps1
 source /usr/local/etc/bash_completion.d/git-prompt.sh
@@ -18,3 +20,5 @@ GIT_PS1_SHOWUPSTREAM="auto"
 GIT_PS1_SHOWCOLORHINTS=true
 export PS1="\n\[\e[0;36m\][\$(date \"+%Y/%m/%d %H:%M:%S\")]\\n\[\e[1;33m\]\u@\[\e[1;35m\]\h:\w\[\033[36m\] \$(__git_ps1) \n\[\e[0;32m\]\$ "
 ```
+
+`source ~/.bashrc`
