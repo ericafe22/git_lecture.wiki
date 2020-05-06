@@ -18,7 +18,7 @@ GIT_PS1_SHOWSTASHSTATE=true
 GIT_PS1_SHOWUNTRACKEDFILES=true
 GIT_PS1_SHOWUPSTREAM="auto"
 GIT_PS1_SHOWCOLORHINTS=true
-export PS1="\n\[\e[0;36m\][\$(date \"+%Y/%m/%d %H:%M:%S\")]\\n\[\e[1;33m\]\u@\[\e[1;35m\]\h:\w\[\033[36m\] \$(__git_ps1) \n\[\e[0;32m\]\$ "
+export PS1='[\u@\h \W$(__git_ps1 " (%s)")]\$ '
 ```
 
 `source ~/.bashrc`
